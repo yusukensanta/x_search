@@ -1,6 +1,6 @@
 {
   "devDependencies": {
-    "@google/clasp": "^3.0.6-alpha",
+    "@google/clasp": "^3.4.1",
     "@types/google-apps-script": "^1.0.99",
     "typescript": "^5.8.3"
   }
